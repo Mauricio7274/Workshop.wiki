@@ -15,7 +15,6 @@
    - [Implementación en OpenPLC](#implementación-en-OpenPLC)
 4. [Validación del Sistema](#validación-del-sistema)
    - [Pruebas de Simulación](#pruebas-de-simulación)
-5. [Distribución de Roles y Actividades](#distribución-de-roles-y-actividades)
 6. [Conclusiones](#conclusiones)
 7. [Referencias](#referencias)
 
