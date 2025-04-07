@@ -142,8 +142,8 @@ El sistema del control del tanque se realizo en OpenPLC utilizando el lenguaje L
 
 #### Código
 
-<img width="428" alt="image" src="https://github.com/user-attachments/assets/f9e73196-08dc-413c-91c7-b2e02fd9a47d" />
-<img width="377" alt="image" src="https://github.com/user-attachments/assets/1dc672b8-523a-492f-a9b0-c0571ee331ff" />
+<img width="448" alt="image" src="https://github.com/user-attachments/assets/f9e73196-08dc-413c-91c7-b2e02fd9a47d" />
+<img width="477" alt="image" src="https://github.com/user-attachments/assets/1dc672b8-523a-492f-a9b0-c0571ee331ff" />
 
 
 #### Entradas Digitales (Inputs)
