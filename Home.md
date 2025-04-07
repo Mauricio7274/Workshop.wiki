@@ -6,11 +6,10 @@
 1. [Introducción y Objetivos](#introducción-y-objetivos)
 2. [Diseño del Sistema](#diseño-del-sistema)
    - [Requisitos del Sistema](#requisitos-del-sistema)
-   - [Restricciones de Diseño](#restricciones-de-diseño)
+ 
 
 3. [Desarrollo e Implementación](#desarrollo-e-implementación)
    - [Implementación en CODESYS](#implementación-en-CODESYS)
-   - [Diagrama de Actividades](#diagrama-de-actividades)
    - [Variables del Sistema](#variables-del-sistema)
    - [Programación LADDER](#programación-ladder)
    - [Interfaz HMI](#interfaz-hmi)
