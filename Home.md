@@ -51,7 +51,7 @@ Los principales requisitos del sistema son:
 | ID | Descripción | Prioridad | Viabilidad Técnica | Impacto |
 |----|-------------|-----------|-------------------|---------|
 | RF-01 | Control de nivel del liquido | Alta | Alta | Alto - Funcionalidad central del sistema |
-| RF-01.1 | El sistema debe indicar visualmente en que estado se encuentra. | Alta | Alta - indicar visualmente el estado actual del sistema |
+| RF-01.1 | El sistema debe indicar visualmente en que estado se encuentra. | Alta | Alta | Alta - indicar visualmente el estado actual del sistema |
 | RF-02 | Detectar errores si los niveles de liquido son imposibles | Alta | Alta | Alto - ejemplo detectar un estado alto de liquido sin detectar un nivel medio |
 
 
@@ -92,29 +92,19 @@ Output4 (BOOL): Error.
 La programación LADDER del sistema está organizada en las siguientes secciones principales:
 
 1. Sección de definición de estados
-* Rung 1: 
+* Rung 1: Validacion de estados Entrantes
 
 
-2.  Sección de Dispensación de Café Molido (Rungs 4-5)
+2. Salidas definidas
 
-* Rung 4: Timer DT2_MV que controla la apertura de la válvula de café molido (OUTPUT1)
+* Rung 2: Timer DT2_MV que controla la apertura de la válvula de café molido (OUTPUT1)
 * Rung 5: Timer DT3_WV para dispensación de agua caliente (OUTPUT2)
 
 3. Sección de Mezclado (Rung 6)
 
 * Timer DT4_MIXER que controla el tiempo de funcionamiento del agitador (OUTPUT3)
 
-4. Sección de Dispensación y Contabilización (Rungs 7-9)
 
-* Rung 7: Timer DT5_Cup para controlar el dispensador de vasos (OUTPUT4)
-* Rung 8: Timer DT6_Cont para la dispensación del café preparado (OUTPUT5)
-* Rung 9: Timer DT7_Dispose para finalizar el ciclo
-
-5. Sección de Finalización y Conteo (Rungs 10-12)
-
-* Rung 10: Timer DT8_F para controlar la secuencia final
-* Rung 11: Contador CTU_1 para registrar la cantidad de cafés dispensados
-* Rung 12: Enclavamiento de seguridad mediante INPUT1 y verificación de sensores
 
 ### Código
 ![image](https://github.com/user-attachments/assets/693193f2-88ba-48ea-b7e1-0bc6cd6f5853)
