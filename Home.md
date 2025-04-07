@@ -135,7 +135,7 @@ Se realizaron simulaciones en **CODESYS**, validando:
 ### Implementación en OpenPLC
 
 El sistema del control del tanque se realizo en OpenPLC utilizando el lenguaje Ladder. La lógica de control está basada en sensores para detectar el nivel del agua. y ser representados en diferentes salidas de tipo led.
-### Variables del Sistema en OpenPLC. Se siguió utilizando las variables de la implementación de CODESYS
+### Variables del Sistema en OpenPLC. 
 
 #### Código
 
