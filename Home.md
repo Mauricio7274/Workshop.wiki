@@ -10,7 +10,6 @@
 
 3. [Desarrollo e Implementación](#desarrollo-e-implementación)
    - [Implementación en CODESYS](#implementación-en-CODESYS)
-   - [Variables del Sistema](#variables-del-sistema)
    - [Programación LADDER](#programación-ladder)
    - [Interfaz HMI](#interfaz-hmi)
    - [Implementación en OpenPLC](#implementación-en-OpenPLC)
